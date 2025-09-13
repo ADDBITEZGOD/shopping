@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shopping List</title>
+</head>
+
+<body>
+    <h2>Shopping List</h2>
+    <input type="text" id="itemInput" placeholder="Add item">
+    <button onclick="addItem()">Add</button>
+    <ul id="shoppingList"></ul>
+    <script>
+        function addItem() {
+            const input = document.getElementById('itemInput');
+            const value = input.value.trim();
+            if (value) {
+                const li = document.createElement('li');
+                li.textContent = value;
+                document.getElementById('shoppingList').appendChild(li);
+                input.value = '';
+            }
+        }
+    </script>
+</body>
+
+</html>
